@@ -80,7 +80,7 @@ Skills:
 - Choosing Effective Visuals
 - Business Insights and Analysis
 
-![Tata Data Visualisation Certificate](tata-data-visualisation.png)
+![Tata Data Visualisation Certificate](./tata-data-visualisation.png)
 
 ---
 
@@ -95,4 +95,4 @@ Skills:
 - Business Reporting
 - Data Storytelling
 
-![Tata GenAI Certificate](tata-genai-data-analytics.png)
+![Tata GenAI Certificate](./tata-genai-data-analytics.png)
