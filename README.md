@@ -24,7 +24,8 @@ I am a BCA student interested in Data Analytics and Business Intelligence.
 - Tata Data Visualisation Virtual Experience
 
 ## Contact
-- LinkedIn: Add your profile link here
+## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/santhiya-subash-73031134b/)
 
 ## Project 1: Retail Business Intelligence Dashboard
 
