@@ -73,3 +73,17 @@ This project focuses on analysing retail business performance using Microsoft Po
 ### Customer Analytics
 ![Customer Analytics](screenshots/customer-analytics.png)
 
+## Certifications
+
+### 1. Data Visualisation: Empowering Business with Effective Insights
+- **Platform:** Tata Group - Forage
+- **Completion:** November 2026
+- [View Certificate](certificates/tata-data-visualisation.png)
+
+### 2. GenAI Powered Data Analytics Job Simulation
+- **Platform:** Tata Group - Forage
+- **Completion:** November 2026
+- [View Certificate](certificates/tata-genai-data-analytics.png)
+
+[View All Certificates](certificates/README.md)
+
