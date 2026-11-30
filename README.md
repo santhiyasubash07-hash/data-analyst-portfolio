@@ -13,8 +13,13 @@ I am a BCA student interested in Data Analytics and Business Intelligence.
 - HTML, CSS, JavaScript, PHP, MySQL
 
 ## Projects
-Coming Soon!
 
+### 1. Retail Business Intelligence Dashboard
+- **Tool:** Microsoft Power BI
+- **Focus:** Retail Sales, Profitability, Customer Analytics, Product Analysis, Regional Analysis and Returns.
+- **Report Pages:** 7 interactive dashboard pages.
+- **Project File:** [View Power BI Project](Retail_Business_Intelligence_4.pbix)
+- **Dashboard Screenshots:** Available above.
 ## Certifications
 - Tata Data Visualisation Virtual Experience
 
